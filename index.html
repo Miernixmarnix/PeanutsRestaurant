@@ -7,29 +7,29 @@
 <!-- DEMO: keep this until the site is approved and goes live on their own domain -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Peanuts Restaurant on Adriaan Laclé Boulevard in Oranjestad. Local Aruban dishes, daily soups and their famous peanut sauce. Open every day.">
-<meta name="theme-color" content="#FBF6EE">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c5 0 7 4 6 7-1 2-1 3 0 5 2 4-1 14-6 14S8 19 10 15c1-2 1-3 0-5-1-3 1-7 6-7z' fill='%23C9965A' stroke='%238A5A2B' stroke-width='1.5'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#FFF9F6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C9371F'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='22' fill='%23fff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
 <style>
-/* Friendly "local family restaurant" look taken from their storefront: cream walls, red sign lettering,
-   green awning and peanut tan. Four pages: Home (#home), Menu (#menu), Reviews (#reviews), Visit (#visit). */
+/* Peanuts' own look, taken from their take-away menu: the red script logo, pale-pink "peanut paper" and dark text.
+   Four pages in one file: Home (#home), Menu (#menu), Reviews (#reviews), Visit (#visit). */
 :root {
-  --bg: #FBF6EE;           /* main page background (cream walls) */
-  --alt: #F3EADB;          /* alternate section background */
-  --tint: #EBD5B0;         /* peanut tan: icon circles, empty photo slots */
-  --card: #FFFDF8;
-  --ink: #2A1E16;          /* dark roast: text */
-  --soft: #66574B;         /* secondary text */
-  --line: rgba(42, 30, 22, .12);
-  --primary: #2E6B3A;      /* awning green: buttons (white text) */
-  --primary-dark: #22532C; /* button hover */
-  --accent: #C0392B;       /* sign red: small accents */
-  --sea: #2E6B3A;          /* info icons */
+  --bg: #FFF9F6;           /* main page background (warm white) */
+  --alt: #FCE8E3;          /* alternate section background (the pink of their menu) */
+  --tint: #F8D8D0;         /* icon circles, empty photo slots */
+  --card: #FFFFFF;
+  --ink: #2A1A16;          /* text */
+  --soft: #6A5550;         /* secondary text */
+  --line: rgba(42, 26, 22, .12);
+  --primary: #C9371F;      /* logo red: buttons (white text) */
+  --primary-dark: #A62C18; /* button hover */
+  --accent: #C9371F;       /* logo red: small accents */
+  --sea: #C9371F;          /* info icons */
   --star: #E0A526;
-  --shadow: 0 1px 2px rgba(42, 30, 22, .06), 0 10px 26px rgba(42, 30, 22, .08);
-  --font-head: 'Arvo', Rockwell, Georgia, serif;
+  --shadow: 0 1px 2px rgba(42, 26, 22, .06), 0 10px 26px rgba(42, 26, 22, .08);
+  --font-head: 'Lobster', 'Brush Script MT', Georgia, serif;   /* same style as their logo and menu headings */
   --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   color-scheme: light;
 }
@@ -78,12 +78,9 @@ img,video,svg,iframe{display:block}
 .media.is-missing>img,.media.is-missing>video{display:none}
 .ph{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center;color:var(--ink);font-size:14px;font-weight:600;
   background:repeating-linear-gradient(0deg,rgba(110,80,40,.10) 0 2px,transparent 2px 22px),var(--tint)}
-.ph svg{width:42px;height:42px}
 .media.is-missing .ph{display:flex}
 .ph code{font:500 12px ui-monospace,Consolas,monospace;color:var(--ink);opacity:.7;overflow-wrap:anywhere}
-.tag{position:absolute;left:10px;top:10px;z-index:2;padding:4px 9px;border-radius:6px;background:rgba(20,32,42,.72);color:#fff;font-size:12px;font-weight:600}
-.media.is-missing .tag{display:none}
-.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:32px 12px 10px;background:linear-gradient(to top,rgba(20,32,42,.7),transparent);color:#fff;font-size:14px;font-weight:600;text-align:left}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:32px 12px 10px;background:linear-gradient(to top,rgba(42,26,22,.7),transparent);color:#fff;font-size:14px;font-weight:600;text-align:left}
 .media.is-missing .cap{display:none}
 </style>
 </head>
@@ -95,15 +92,15 @@ img,video,svg,iframe{display:block}
   - ALL content you'll want to change lives at the top of the <script> at the bottom:
       CONFIG   ← phone, address, hours, links, ratings, languages
       HERO     ← hero photo / video
-      PHOTOS   ← photo slots (assets/photos/name-sm.jpg 800px + name.jpg 1920px)
-      MENU     ← sample menu (placeholders until confirmed)
+      PHOTOS   ← gallery (assets/photos/name-sm.jpg 800px wide + name.jpg 1920px)
+      MENU     ← menu (see the note above it for where it comes from)
       T        ← all page text, one block per language
   - Any text marked [price] or "to be confirmed" is a placeholder. Never fill it in without the owner's OK.
   ============================================================
 -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <!-- Simple peanut mark (placeholder). Their real logo goes in assets/logo.jpg -->
-  <symbol id="i-logo" viewBox="0 0 48 48"><path d="M24 4c7.5 0 10.5 6 9 10.5-1.2 3.2-1.2 4.6 0 7.5 3 6.5-1.5 22-9 22s-12-15.5-9-22c1.2-2.9 1.2-4.3 0-7.5C13.5 10 16.5 4 24 4z" fill="#C9965A" stroke="#8A5A2B" stroke-width="2.2"/><path d="M19 15c3 1.5 7 1.5 10 0M18 30c4 2 8 2 12 0" stroke="#8A5A2B" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  <!-- Peanut drawing, used as a small icon -->
+  <symbol id="i-peanut" viewBox="0 0 48 48"><path d="M24 4c7.5 0 10.5 6 9 10.5-1.2 3.2-1.2 4.6 0 7.5 3 6.5-1.5 22-9 22s-12-15.5-9-22c1.2-2.9 1.2-4.3 0-7.5C13.5 10 16.5 4 24 4z" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M19 15c3 1.5 7 1.5 10 0M18 30c4 2 8 2 12 0" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round"/></symbol>
 
   <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6 15h4"/></g></symbol>
   <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
@@ -136,10 +133,8 @@ img,video,svg,iframe{display:block}
 <style>
 .bar{position:sticky;top:0;z-index:30;background:rgba(246,241,231,.97);border-bottom:1px solid var(--line)}
 .bar .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo lang" "tabs tabs";align-items:center;column-gap:12px}
-.logo{grid-area:logo;display:flex;align-items:center;gap:8px;height:58px;font:700 22px/1 var(--font-head);white-space:nowrap}
-.logo svg{width:32px;height:32px}
-.logo-img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
-.has-logo .logo svg,.has-logo .foot .name svg{display:none}
+.logo{grid-area:logo;color:var(--primary);display:flex;align-items:center;gap:8px;height:58px;font:700 22px/1 var(--font-head);white-space:nowrap}
+.logo img{width:auto;height:40px;flex:none}
 .lang{grid-area:lang;display:flex;padding:3px;border:1px solid var(--line);border-radius:50px;background:var(--card)}
 .lang button{min-width:42px;min-height:36px;padding:0 9px;border-radius:50px;font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--soft)}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -156,7 +151,7 @@ img,video,svg,iframe{display:block}
 </style>
 <header class="bar">
   <div class="wrap">
-    <a href="#home" class="logo" aria-label="Peanuts Restaurant, home"><img class="logo-img" data-logo alt="" hidden><svg aria-hidden="true"><use href="#i-logo"/></svg><span>Peanuts</span></a>
+    <a href="#home" class="logo" aria-label="Peanuts Restaurant, home"><img src="assets/logo.png" alt="" width="353" height="91"></a>
     <div class="lang" id="lang" role="group" aria-label="Language"></div>
     <nav class="tabs" aria-label="Pages">
       <a href="#home" data-page="home" data-t="nav_home">Home</a>
@@ -237,7 +232,7 @@ img,video,svg,iframe{display:block}
       <div>
         <p class="kicker"><svg class="ic"><use href="#i-pin"/></svg><span data-t="kicker">Downtown Oranjestad</span></p>
         <h1 class="h1" data-t="h1">Real Aruban food, and the peanut sauce everyone talks about</h1>
-        <p class="sub" data-t="sub">A local family restaurant on Adriaan Laclé Boulevard. Pan bati, funchi, keri keri and soups of the day, with local and international dishes on the menu.</p>
+        <p class="sub" data-t="sub">Local and international cuisine in downtown Oranjestad. Keshi yena, carni stoba and kerri kerri, with pan bati, funchi and fries with peanut sauce on the side.</p>
         <div class="ctas">
           <a href="#menu" class="btn btn-p" data-t="btn_menu">See the menu</a>
           <a data-link="directions" class="btn btn-o"><svg class="ic"><use href="#i-pin"/></svg><span data-t="btn_dir">Get directions</span></a>
@@ -255,8 +250,8 @@ img,video,svg,iframe{display:block}
         <li class="hot"><span class="dot"><svg class="ic"><use href="#i-cal"/></svg></span><span><b data-t="g1">Open every day</b><span data-t="g1s">Lunch and dinner, seven days a week</span></span></li>
         <li><span class="dot"><svg class="ic"><use href="#i-clock"/></svg></span><span><b data-short-hours></b><span data-t="g2s">Weekend hours differ · to be confirmed</span></span></li>
         <li><span class="dot"><svg class="ic"><use href="#i-coffee"/></svg></span><span><b data-t="g3">Breakfast on weekends</b><span data-t="g3s">Saturday and Sunday from 8 AM</span></span></li>
-        <li><span class="dot"><svg class="ic"><use href="#i-cash"/></svg></span><span><b data-t="g4">Prices in florins</b><span data-t="g4s">Aruban florins (AWG) · to be confirmed</span></span></li>
-        <li><span class="dot"><svg class="ic"><use href="#i-bag"/></svg></span><span><b data-t="g5">Takeaway available</b><span data-t="g5s">Call ahead and pick it up</span></span></li>
+        <li><span class="dot"><svg class="ic"><use href="#i-cash"/></svg></span><span><b data-t="g4">Prices in florins</b><span data-t="g4s">Most mains AWG 21–39</span></span></li>
+        <li><span class="dot"><svg class="ic"><use href="#i-bag"/></svg></span><span><b data-t="g5">Takeaway available</b><span data-t="g5s">Call 583-4343 and pick it up</span></span></li>
         <li><span class="dot"><svg class="ic"><use href="#i-snow"/></svg></span><span><b data-t="g6">Bring a light sweater</b><span data-t="g6s">The air conditioning is nice and cold</span></span></li>
       </ul>
     </div>
@@ -267,8 +262,8 @@ img,video,svg,iframe{display:block}
     <div class="wrap">
       <ul>
         <li><a data-link="google"><b data-score="google"></b><span class="stars" data-stars="google"></span><span data-count="google"></span></a></li>
-        <li><a href="#menu"><b style="font-size:18px" data-t="p2">Peanut sauce</b><span data-t="p2s">Their specialty</span></a></li>
-        <li><a href="#menu"><b style="font-size:18px" data-t="p3">Soup of the day</b><span data-t="p3s">Changes daily</span></a></li>
+        <li><a href="#menu"><b style="font-size:19px" data-t="p2">Best Peanut Sauce on the Island</b><span data-t="p2s">Their own slogan</span></a></li>
+        <li><a href="#menu"><b style="font-size:19px" data-t="p3">Three soups</b><span data-t="p3s">Chicken, Aruban beef or fish</span></a></li>
       </ul>
     </div>
   </section>
@@ -279,8 +274,8 @@ img,video,svg,iframe{display:block}
       <h2 class="h2" data-t="why_h">Why locals keep coming back</h2>
       <p class="lead" data-t="why_lead">Tasty, affordable local food with friendly service, right in town.</p>
       <div class="why">
-        <article class="card pad"><span class="dot"><svg class="ic"><use href="#i-logo"/></svg></span><h3 class="h3" data-t="w1">The peanut sauce</h3><p class="soft" data-t="w1p">It's what the restaurant is named after, and it's on a lot of plates.</p></article>
-        <article class="card pad"><span class="dot"><svg class="ic"><use href="#i-bowl"/></svg></span><h3 class="h3" data-t="w2">Aruban classics</h3><p class="soft" data-t="w2p">Pan bati, fried funchi, keri keri and banana hasa, plus a soup of the day.</p></article>
+        <article class="card pad"><span class="dot"><svg class="ic"><use href="#i-peanut"/></svg></span><h3 class="h3" data-t="w1">The peanut sauce</h3><p class="soft" data-t="w1p">It's what the restaurant is named after, and it's on a lot of plates.</p></article>
+        <article class="card pad"><span class="dot"><svg class="ic"><use href="#i-bowl"/></svg></span><h3 class="h3" data-t="w2">Aruban classics</h3><p class="soft" data-t="w2p">Keshi yena, carni stoba, kerri kerri and balchi pisca, with pan bati or funchi on the side.</p></article>
         <article class="card pad"><span class="dot"><svg class="ic"><use href="#i-kid"/></svg></span><h3 class="h3" data-t="w3">Family friendly</h3><p class="soft" data-t="w3p">A relaxed place for the whole family, with a kids' menu.</p></article>
       </div>
     </div>
@@ -324,27 +319,24 @@ img,video,svg,iframe{display:block}
 .menu li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-top:1px solid var(--line)}
 .menu li .nm{font-weight:600}
 .menu li .nm small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
-.menu li .fill{flex:1;border-bottom:1.5px dotted rgba(20,32,42,.25);transform:translateY(-4px)}
+.menu li .fill{flex:1;border-bottom:1.5px dotted rgba(42,26,22,.25);transform:translateY(-4px)}
 .menu li .pr{font-weight:600;white-space:nowrap}
 .menu li .pr.ph-txt{font:500 14px ui-monospace,Consolas,monospace;color:var(--accent)}
-@media(min-width:820px){.intro{padding:64px 0 8px}.feat{display:flex;gap:16px;align-items:flex-start;margin-top:24px;padding:20px;border-left:5px solid var(--accent)}
-.feat .dot{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:50%;background:var(--tint);color:var(--accent)}
-.feat p{margin-top:4px;color:var(--soft)}
-.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps li{flex-direction:column}.menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}}
+@media(min-width:820px){.intro{padding:64px 0 8px}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps li{flex-direction:column}.menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}}
 </style>
 <main id="page-menu" data-view="menu" hidden>
   <section class="intro">
     <div class="wrap">
       <p class="kicker" data-t="nav_menu">Menu</p>
-      <h1 class="h1" data-t="menu_h">Local food, cooked fresh</h1>
-      <div class="card feat"><span class="dot"><svg class="ic"><use href="#i-logo"/></svg></span><div><b class="h3" data-t="feat_h">Don't skip the peanut sauce</b><p data-t="feat_p">Their peanut sauce is what Peanuts is known for. Ask for it with your meal.</p></div></div>
-      <p class="note"><svg class="ic"><use href="#i-info"/></svg><span data-t="menu_note">Sample menu, to be confirmed with Peanuts. Anything marked [price] is a placeholder.</span></p>
+      <h1 class="h1" data-t="menu_h">Local and international cuisine</h1>
+      <div class="card feat"><span class="dot"><svg class="ic"><use href="#i-peanut"/></svg></span><div><b class="h3" data-t="feat_h">Don't skip the peanut sauce</b><p data-t="feat_p">Their slogan says it: "Best Peanut Sauce on the Island". Try the fries with peanut sauce, or ask for it with your meal.</p></div></div>
+      <p class="note"><svg class="ic"><use href="#i-info"/></svg><span data-t="menu_note">From Peanuts' own take-away menu. Prices are in Aruban florins (AWG) and may have changed, so check with the restaurant.</span></p>
     </div>
   </section>
   <section class="sec" style="padding-top:8px">
     <div class="wrap">
       <div class="menu" id="menuList"></div>
-      <p class="note" style="border-style:solid;background:var(--card)"><svg class="ic"><use href="#i-bag"/></svg><span><b data-t="g5">Takeaway available</b> · <span data-t="g5s">Call ahead and pick it up</span></span></p>
+      <p class="note" style="border-style:solid;background:var(--card)"><svg class="ic"><use href="#i-bag"/></svg><span><b data-t="g5">Takeaway available</b> · <span data-t="g5s">Call 583-4343 and pick it up</span></span></p>
     </div>
   </section>
 </main>
@@ -443,12 +435,10 @@ img,video,svg,iframe{display:block}
 .foot{background:var(--alt);border-top:1px solid var(--line);font-size:15px}
 .foot .top{display:grid;gap:20px;padding-top:40px;padding-bottom:28px}
 .foot .name{display:flex;align-items:center;gap:8px;font:700 22px/1 var(--font-head)}
-.foot .name svg{width:30px;height:30px}
+.foot .name img{width:auto;height:36px}
 .foot address{margin-top:10px;font-style:normal;color:var(--soft)}
 .foot .fb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:50px;background:var(--card);font-weight:600;width:fit-content}
 .foot .fb:hover{border-color:var(--primary)}
-.foot .credit a{text-decoration:underline;text-underline-offset:2px}
-.foot .credit #photoCredits{display:block;margin-bottom:6px}
 .foot .credit{padding-top:16px;padding-bottom:20px;border-top:1px solid var(--line);font-size:12px;color:var(--soft);opacity:.85}
 @media(min-width:820px){.foot .top{grid-template-columns:1fr auto;align-items:center}}
 /* Sticky Call / Directions bar on phones */
@@ -461,13 +451,13 @@ html.lock .quick{display:none}
 <footer class="foot">
   <div class="wrap top">
     <div>
-      <p class="name"><img class="logo-img" data-logo alt="" hidden><svg aria-hidden="true"><use href="#i-logo"/></svg>Peanuts Restaurant</p>
+      <p class="name"><img src="assets/logo.png" alt="" width="353" height="91"></p>
       <address><span data-address></span><br><a data-link="tel" data-phone></a></address>
     </div>
     <span class="ctas"><a data-link="facebook" class="fb"><svg class="ic"><use href="#i-fb"/></svg>Facebook</a><a data-link="instagram" class="fb"><svg class="ic"><use href="#i-ig"/></svg>Instagram</a></span>
   </div>
   <!-- DEMO credit: keep it small -->
-  <p class="wrap credit"><span id="photoCredits"></span>Concept demo by HIXZ Media</p>
+  <p class="wrap credit">Concept demo by HIXZ Media</p>
 </footer>
 <nav class="quick" aria-label="Quick actions">
   <a data-link="tel" class="btn btn-o"><svg class="ic"><use href="#i-phone"/></svg><span data-t="btn_call">Call</span></a>
@@ -484,6 +474,10 @@ html.lock .quick{display:none}
 .lbimg img{max-width:min(100%,1100px);max-height:100%;object-fit:contain;border-radius:8px}
 .lbnav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px 20px}
 .lbnav p{text-align:center;font-size:15px}
+/* Lobster has one weight: keep headings at 400 so the browser doesn't fake a bold */
+.h1,.h2,.h3,.steps b,.proof b,.rate .big b{font-weight:400}
+.h1{line-height:1.12}.h2{line-height:1.15}
+.menu .h3{font-size:26px;color:var(--primary)}
 </style>
 <div id="lightbox" class="modal" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
   <div class="mbar"><span id="lbcount"></span><button type="button" class="mbtn" id="lbclose" aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button></div>
@@ -506,8 +500,7 @@ html.lock .quick{display:none}
     address:   'Adriaan Laclé Boulevard 28, Oranjestad, Aruba',
     phone:     '+297 583 4343',
     tel:       '+2975834343',
-    logo:      'assets/logo.jpg',                    // save their logo here (it shows up by itself)
-    facebook:  '',                                   // TODO: their Facebook page URL (link stays hidden while empty)
+    facebook:  '',                                   // no Facebook page found; add it here if they have one (the link stays hidden while empty)
     instagram: '',
     reserve:   '',
     directions:`https://www.google.com/maps/dir/?api=1&destination=${Q}`,
@@ -517,7 +510,7 @@ html.lock .quick{display:none}
 
     // Ratings: re-check the number the day before the pitch
     ratings: {
-      google: { label: 'Google', score: 4.1, count: 708 }
+      google: { label: 'Google', score: 4.1, count: 710 }
     },
     asOf: { en: 'December 2026', pap: 'december 2026', nl: 'december 2026' },
 
@@ -530,56 +523,57 @@ html.lock .quick{display:none}
     ],
 
     languages: ['en', 'pap', 'nl'],
-    showFilePaths: true          // set to false before the pitch
+    showFilePaths: false   // true = empty photo slots show which file to add (handy while building)
   };
 
   // ===================== SWAP: hero =====================
-  // Your own photo of the storefront works great here (the red sign is very recognisable).
+  // photo: name of a photo in assets/photos/ (name-sm.jpg on phones, name.jpg on big screens)
+  // video: optional silent loop, e.g. 'assets/videos/hero-loop.mp4' (H.264, faststart, ~1–1.5 MB). Leave '' for photo only.
   const HERO = {
-    photo: 'storefront',
+    photo: 'plantain-plate',
     video: '',
-    sample: false,
     position: '50% 50%',
-    alt: 'The front of Peanuts Restaurant with its red sign'
+    alt: 'Chicken with rice, salad and fried banana'
   };
 
   // ===================== SWAP: photos =====================
-  // Save photos from their social media (or your own) into assets/photos/ with these names (name.jpg + name-sm.jpg).
+  // From Peanuts' Google Maps listing (they have no Facebook page). Swap in the owner's own photos before the site goes live.
+  // Each needs assets/photos/name-sm.jpg (800px wide) and assets/photos/name.jpg (1920px). Lowercase, hyphens.
+  // 6 photos fill the grid neatly (one big + five small).
   const PHOTOS = [
-    { name: 'peanut-sauce',  caption: { en: 'The famous peanut sauce', pap: 'E famoso salsa di pinda', nl: 'De beroemde pindasaus' }, alt: 'A dish with peanut sauce' },
-    { name: 'pan-bati',      caption: { en: 'Pan bati',                pap: 'Pan bati',                nl: 'Pan bati' },             alt: 'Pan bati' },
-    { name: 'keri-keri',     caption: { en: 'Keri keri',               pap: 'Keri keri',               nl: 'Keri keri' },            alt: 'Keri keri' },
-    { name: 'soup',          caption: { en: 'Soup of the day',         pap: 'Sopi di dia',             nl: 'Soep van de dag' },      alt: 'A bowl of soup' },
-    { name: 'funchi',        caption: { en: 'Fried funchi',            pap: 'Funchi hasa',             nl: 'Gebakken funchi' },      alt: 'Fried funchi' },
-    { name: 'dining-room',   caption: { en: 'Inside the restaurant',   pap: 'Paden di restaurant',     nl: 'Binnen in het restaurant' }, alt: 'The dining room' }
+    { name: 'storefront',       caption: { en: 'On Adriaan Laclé Boulevard', pap: 'Na Adriaan Laclé Boulevard', nl: 'Aan de Adriaan Laclé Boulevard' }, alt: 'The front of Peanuts Restaurant with its sign and palm trees' },
+    { name: 'local-plate',      caption: { en: 'Local food, Aruban style', pap: 'Cuminda local, estilo Arubiano', nl: 'Lokaal eten, Arubaanse stijl' }, alt: 'A plate of local food with stew, fried sides and croquettes' },
+    { name: 'steak-fries',      caption: { en: 'Steak with fries and salad', pap: 'Steak cu patat y salada', nl: 'Steak met friet en salade' }, alt: 'Steak strips with fries, salad and two sauces' },
+    { name: 'fried-fish-fries', caption: { en: 'Big plates with fries and salad', pap: 'Plato grandi cu patat y salada', nl: 'Grote borden met friet en salade' }, alt: 'A breaded fillet with fries, rice and salad' },
+    { name: 'stew-plantain',    caption: { en: 'Hearty local plates', pap: 'Plato local cu smak', nl: 'Stevige lokale gerechten' }, alt: 'Stewed meat with fried sides' },
+    { name: 'dining-room',      caption: { en: 'Inside, nice and cool', pap: 'Paden, bon fresco', nl: 'Binnen, lekker koel' }, alt: 'The dining room with wooden tables and the bar' }
   ];
 
   // ===================== SWAP: menu =====================
-  // SAMPLE MENU — only dishes mentioned in public listings and reviews. Keep '[price]' until the owner confirms.
+  // REAL MENU — copied from Peanuts' own take-away menu (photo on their Google Maps listing).
+  // Prices in Aruban florins. The menu isn't dated, so prices may have changed: confirm with the owner before going live.
+  const S = (en, pap, nl) => ({ en, pap, nl });
+  const item = (name, price) => ({ name, price: 'AWG ' + price.toFixed(2) });
   const MENU = [
-    { title: { en: 'Local plates', pap: 'Plato local', nl: 'Lokale gerechten' },
-      note:  { en: 'Aruban home cooking.', pap: 'Cuminda di cas Arubiano.', nl: 'Arubaanse thuiskeuken.' },
-      items: [
-        { name: { en: 'Keri keri', pap: 'Keri keri', nl: 'Keri keri' }, desc: { en: 'Shredded fish, Aruban style', pap: '', nl: 'Gestoofde draadjesvis, Arubaans' }, price: '[price]' },
-        { name: { en: 'Local mix plate', pap: 'Plato mixto local', nl: 'Lokaal mixbord' }, desc: { en: 'With pan bati, fried funchi and banana hasa', pap: 'Cu pan bati, funchi hasa y banana hasa', nl: 'Met pan bati, gebakken funchi en gebakken banaan' }, price: '[price]' },
-        { name: { en: '[More local dishes]', pap: '[Mas cuminda local]', nl: '[Meer lokale gerechten]' }, price: '[price]' }
-      ] },
-    { title: { en: 'With peanut sauce', pap: 'Cu salsa di pinda', nl: 'Met pindasaus' },
-      note:  { en: 'The house specialty.', pap: 'E especialidad di cas.', nl: 'De specialiteit van het huis.' },
-      items: [
-        { name: { en: '[Dish with peanut sauce]', pap: '[Plato cu salsa di pinda]', nl: '[Gerecht met pindasaus]' }, price: '[price]' }
-      ] },
-    { title: { en: 'Soups and sides', pap: 'Sopi y acompañamento', nl: 'Soep en bijgerechten' },
-      note:  { en: 'The soup changes every day.', pap: 'E sopi ta cambia tur dia.', nl: 'De soep wisselt elke dag.' },
-      items: [
-        { name: { en: 'Soup of the day', pap: 'Sopi di dia', nl: 'Soep van de dag' }, price: '[price]' },
-        { name: { en: 'Pan bati', pap: 'Pan bati', nl: 'Pan bati' }, price: '[price]' },
-        { name: { en: 'Fried funchi', pap: 'Funchi hasa', nl: 'Gebakken funchi' }, price: '[price]' },
-        { name: { en: 'Banana hasa', pap: 'Banana hasa', nl: 'Gebakken banaan' }, price: '[price]' }
-      ] },
-    { title: { en: 'International', pap: 'Internacional', nl: 'Internationaal' },
-      note:  { en: 'Something for everyone, kids included.', pap: 'Algo pa tur hende, tambe pa mucha.', nl: 'Voor ieder wat wils, ook voor kinderen.' },
-      items: [ { name: { en: '[International dishes]', pap: '[Plato internacional]', nl: '[Internationale gerechten]' }, price: '[price]' } ] }
+    { title: S('Starters', 'Entrada', 'Voorgerechten'), note: S('Three soups and something to share.', 'Tres sopi y algo pa parti.', 'Drie soepen en iets om te delen.'),
+      items: [ item('Chicken soup', 9.5), item('Aruban beef soup', 11), item('Fish soup', 11), item('Chicken nuggets', 12), item('Mozzarella sticks', 12), item('Chinese egg rolls', 11), item('Calamari fritti', 16.5) ] },
+    { title: S('Chicken', 'Galiña', 'Kip'),
+      items: [ item('Chicken basket', 21.5), item('Chicken sate basket', 22.5), item('Chicken wings basket', 22.5), item('Chicken cutlet', 22.5), item('Curry chicken', 24), item('Chicken cut small', 24), item('Chicken chop suey', 24),
+               item('Chicken mushroom', 26), item('Chicken parmesan', 26.5), item('Pollo a la plancha', 26.5), item('Chicken alfredo', 26.5), item('Chicken chow mein', 25.5), item('Keshi yena', 26.5) ] },
+    { title: S('Salads', 'Salada', 'Salades'),
+      items: [ item('Chicken caesar', 21), item('Shrimp caesar', 28), item('Summer chicken salad', 26), item('Caribbean shrimp salad', 30), item('Tenderloin salad', 30) ] },
+    { title: S('Meat', 'Carni', 'Vlees'),
+      items: [ item('Steak basket', 22.5), item('Steak cut small', 25), item('Steak chop suey', 25.5), item('Steak mushroom', 26), item('Steak a la plancha', 27.5), item('Tenderloin', 38),
+               item('Pork chop', 24), item('Pork ribs', 24), item('Steak chow mein', 26.5), item('Carni stoba', 26.5), item('Higra hasa', 24) ] },
+    { title: S('Sandwiches', 'Sandwich', 'Broodjes'),
+      items: [ item('Chicken sandwich', 12), item('Chicken sate sandwich', 12), item('Steak sandwich', 12), item('Burger', 14.5), item('Cheeseburger', 15.5), item('Superburger', 16.5), item('Club sandwich', 16.5) ] },
+    { title: S('Fish', 'Pisca', 'Vis'),
+      items: [ item('Breaded shrimp', 21.5), item('Mochi pisca', 25), item('Grouper garlic / creole', 27.5), item('Fish and shrimp garlic / creole', 38.5), item('Shrimp alfredo', 32), item('Shrimp chow mein', 32),
+               item('Frekedel', 23.5), item('Balchi pisca', 23.5), item('Kerri kerri', 23.5), item('Shrimp creole', 32), item('Aruban seafood platter', 39) ] },
+    { title: S('Sides', 'Acompañamento', 'Bijgerechten'), note: S('Don\u2019t leave without the fries with peanut sauce.', 'No bai sin e patat cu salsa di pinda.', 'Ga niet weg zonder de friet met pindasaus.'),
+      items: [ item('Garlic bread', 4), item('Spinach mashed potato', 4), item('Fried banana', 4), item('Avocado', 5), item('Funchi with cheese', 6), item('Pan bati with cheese', 6), item('French fries with peanut sauce', 7) ] },
+    { title: S('Platters', 'Plato mixto', 'Schotels'), note: S('To share with the table.', 'Pa parti cu henter e mesa.', 'Om te delen met de hele tafel.'),
+      items: [ item('Snack platter', 34.5), item('Aruban mix', 38), item('Tenderloin and shrimp', 45), item('Family platter', 85), item('Knock out platter', 145) ] }
   ];
 
   // ===================== SWAP: page text =====================
@@ -589,27 +583,27 @@ html.lock .quick{display:none}
       nav_home: 'Home', nav_menu: 'Menu', nav_reviews: 'Reviews', nav_visit: 'Visit',
       kicker: 'Downtown Oranjestad',
       h1: 'Real Aruban food, and the peanut sauce everyone talks about',
-      sub: 'A local family restaurant on Adriaan Laclé Boulevard. Pan bati, funchi, keri keri and soups of the day, with local and international dishes on the menu.',
+      sub: "Local and international cuisine in downtown Oranjestad. Keshi yena, carni stoba and kerri kerri, with pan bati, funchi and fries with peanut sauce on the side.",
       btn_menu: 'See the menu', btn_dir: 'Get directions', btn_call: 'Call', q_dir: 'Directions',
       gtk: 'Good to know before you go',
       g1: 'Open every day', g1s: 'Lunch and dinner, seven days a week',
       g2s: 'Weekend hours differ · to be confirmed',
       g3: 'Breakfast on weekends', g3s: 'Saturday and Sunday from 8 AM',
-      g4: 'Prices in florins', g4s: 'Aruban florins (AWG) · to be confirmed',
-      g5: 'Takeaway available', g5s: 'Call ahead and pick it up',
+      g4: 'Prices in florins', g4s: "Most mains AWG 21–39",
+      g5: 'Takeaway available', g5s: "Call 583-4343 and pick it up",
       g6: 'Bring a light sweater', g6s: 'The air conditioning is nice and cold',
-      p2: 'Peanut sauce', p2s: 'Their specialty', p3: 'Soup of the day', p3s: 'Changes daily',
+      p2: "Best Peanut Sauce on the Island", p2s: "Their own slogan", p3: "Three soups", p3s: "Chicken, Aruban beef or fish",
       reviews: 'reviews', read_reviews: 'Read the reviews',
       why_k: 'A local favorite', why_h: 'Why locals keep coming back',
       why_lead: 'Tasty, affordable local food with friendly service, right in town.',
       w1: 'The peanut sauce', w1p: "It's what the restaurant is named after, and it's on a lot of plates.",
-      w2: 'Aruban classics', w2p: 'Pan bati, fried funchi, keri keri and banana hasa, plus a soup of the day.',
+      w2: 'Aruban classics', w2p: "Keshi yena, carni stoba, kerri kerri and balchi pisca, with pan bati or funchi on the side.",
       w3: 'Family friendly', w3p: "A relaxed place for the whole family, with a kids' menu.",
       gal_k: 'From the kitchen', gal_h: 'A taste of Peanuts',
       band_h: 'Find us on Adriaan Laclé Boulevard', band_p: 'In the Rutena strip mall, in downtown Oranjestad.', band_btn: 'Plan your visit',
-      menu_h: 'Local food, cooked fresh',
-      feat_h: "Don't skip the peanut sauce", feat_p: 'Their peanut sauce is what Peanuts is known for. Ask for it with your meal.',
-      menu_note: 'Sample menu, to be confirmed with Peanuts. Anything marked [price] is a placeholder.',
+      menu_h: "Local and international cuisine",
+      feat_h: "Don't skip the peanut sauce", feat_p: "Their slogan says it: \"Best Peanut Sauce on the Island\". Try the fries with peanut sauce, or ask for it with your meal.",
+      menu_note: "From Peanuts' own take-away menu. Prices are in Aruban florins (AWG) and may have changed, so check with the restaurant.",
       rev_h: 'What guests say', rev_lead: 'Rating from Google, as of', rev_lead2: 'Tap the card to read the real reviews.',
       rev_lead_no: 'Read what real guests say.', rev_card: 'Ratings, photos and reviews from real guests.',
       read_g: 'Read on Google',
@@ -619,33 +613,33 @@ html.lock .quick{display:none}
       visit_h: 'Come by for a plate', visit_lead: 'On Adriaan Laclé Boulevard in the Rutena strip mall, in downtown Oranjestad.',
       landmark: 'In the Rutena strip mall',
       l_addr: 'Address', l_hours: 'Hours', l_pay: 'Payment', l_phone: 'Phone', tbc: 'Hours to be confirmed', pay_tbc: 'Payment options to be confirmed',
-      ph: 'Photo coming soon', sample: 'Sample photo', photo_by: 'Photo:', credits: ''
+      ph: 'Photo coming soon'
     },
     pap: {
       nav_home: 'Inicio', nav_menu: 'Menu', nav_reviews: 'Reseña', nav_visit: 'Bishita',
       kicker: 'Centro di Playa',
       h1: 'Cuminda Arubiano real, y e salsa di pinda cu tur hende ta papia di dje',
-      sub: 'Un restaurant local di famia na Adriaan Laclé Boulevard. Pan bati, funchi, keri keri y sopi di dia, cu cuminda local y internacional riba e menu.',
+      sub: "Cuminda local y internacional den centro di Playa. Keshi yena, carni stoba y kerri kerri, cu pan bati, funchi y patat cu salsa di pinda banda di dje.",
       btn_menu: 'Mira e menu', btn_dir: 'Haña direccion', btn_call: 'Yama', q_dir: 'Direccion',
       gtk: 'Bon pa sa promé cu bo bai',
       g1: 'Habri tur dia', g1s: 'Lunch y cena, siete dia pa siman',
       g2s: 'Horario di weekend ta diferente · pa confirma',
       g3: 'Desayuno den weekend', g3s: 'Djasabra y diadomingo for di 8:00',
-      g4: 'Prijs na florin', g4s: 'Florin Arubiano (AWG) · pa confirma',
-      g5: 'Tin pa hiba', g5s: 'Yama di antemano y bin busca',
+      g4: 'Prijs na florin', g4s: "Mayoria plato principal AWG 21–39",
+      g5: 'Tin pa hiba', g5s: "Yama 583-4343 y bin busca",
       g6: 'Trece un sweater', g6s: 'E airco ta bon friw',
-      p2: 'Salsa di pinda', p2s: 'Nan especialidad', p3: 'Sopi di dia', p3s: 'Ta cambia tur dia',
+      p2: "Best Peanut Sauce on the Island", p2s: "Nan mes slogan", p3: "Tres sopi", p3s: "Galiña, carni Arubiano of pisca",
       reviews: 'reseña', read_reviews: 'Lesa e reseñanan',
       why_k: 'Un favorito local', why_h: 'Pakiko local ta keda bin bek',
       why_lead: 'Cuminda local sabroso y na bon prijs, cu servicio amabel, mesora den stad.',
       w1: 'E salsa di pinda', w1p: 'E restaurant a haña su nomber di dje, y e ta riba hopi plato.',
-      w2: 'Clasiconan Arubiano', w2p: 'Pan bati, funchi hasa, keri keri y banana hasa, y un sopi di dia.',
+      w2: 'Clasiconan Arubiano', w2p: "Keshi yena, carni stoba, kerri kerri y balchi pisca, cu pan bati of funchi banda di dje.",
       w3: 'Pa henter famia', w3p: 'Un lugar trankil pa henter famia, cu un menu pa mucha.',
       gal_k: 'For di cushina', gal_h: 'Un smak di Peanuts',
       band_h: 'Haña nos na Adriaan Laclé Boulevard', band_p: 'Den e Rutena strip mall, den centro di Playa.', band_btn: 'Planea bo bishita',
-      menu_h: 'Cuminda local, cushiná fresco',
-      feat_h: 'No lubida e salsa di pinda', feat_p: 'Nan salsa di pinda ta loque Peanuts ta conocí p’e. Pidi p’e cu bo cuminda.',
-      menu_note: 'Menu di ehempel, pa confirma cu Peanuts. Tur cos cu ta bisa [price] ta solamente un ehempel.',
+      menu_h: "Cuminda local y internacional",
+      feat_h: 'No lubida e salsa di pinda', feat_p: "Nan slogan ta bisa: \"Best Peanut Sauce on the Island\". Purba e patat cu salsa di pinda, of pidi p’e cu bo cuminda.",
+      menu_note: "For di e menu pa hiba di Peanuts. E prijsnan ta na florin Arubiano (AWG) y por a cambia, so confirma cu e restaurant.",
       rev_h: 'Loque cliente ta bisa', rev_lead: 'Rating di Google, di', rev_lead2: 'Primi riba e karchi pa lesa e reseñanan real.',
       rev_lead_no: 'Lesa loque cliente real ta bisa.', rev_card: 'Rating, potret y reseña di cliente real.',
       read_g: 'Lesa riba Google',
@@ -655,33 +649,33 @@ html.lock .quick{display:none}
       visit_h: 'Pasa pa un plato', visit_lead: 'Na Adriaan Laclé Boulevard den e Rutena strip mall, den centro di Playa.',
       landmark: 'Den e Rutena strip mall',
       l_addr: 'Adres', l_hours: 'Horario', l_pay: 'Pago', l_phone: 'Telefon', tbc: 'Horario pa confirma', pay_tbc: 'Manera di paga pa confirma',
-      ph: 'Potret ta bin pronto', sample: 'Potret di ehempel', photo_by: 'Potret:', credits: ''
+      ph: 'Potret ta bin pronto'
     },
     nl: {
       nav_home: 'Home', nav_menu: 'Menu', nav_reviews: 'Reviews', nav_visit: 'Bezoek',
       kicker: 'Centrum van Oranjestad',
       h1: 'Echt Arubaans eten, en de pindasaus waar iedereen het over heeft',
-      sub: 'Een lokaal familierestaurant aan de Adriaan Laclé Boulevard. Pan bati, funchi, keri keri en soep van de dag, met lokale en internationale gerechten op het menu.',
+      sub: "Lokale en internationale keuken in het centrum van Oranjestad. Keshi yena, carni stoba en kerri kerri, met pan bati, funchi en friet met pindasaus erbij.",
       btn_menu: 'Bekijk het menu', btn_dir: 'Route plannen', btn_call: 'Bellen', q_dir: 'Route',
       gtk: 'Goed om te weten',
       g1: 'Elke dag open', g1s: 'Lunch en diner, zeven dagen per week',
       g2s: 'Weekendtijden wijken af · nog te bevestigen',
       g3: 'Ontbijt in het weekend', g3s: 'Zaterdag en zondag vanaf 8:00',
-      g4: 'Prijzen in florin', g4s: 'Arubaanse florin (AWG) · nog te bevestigen',
-      g5: 'Afhalen kan', g5s: 'Bel van tevoren en haal het op',
+      g4: 'Prijzen in florin', g4s: "De meeste hoofdgerechten AWG 21–39",
+      g5: 'Afhalen kan', g5s: "Bel 583-4343 en haal het op",
       g6: 'Neem een vestje mee', g6s: 'De airco staat lekker koud',
-      p2: 'Pindasaus', p2s: 'Hun specialiteit', p3: 'Soep van de dag', p3s: 'Wisselt elke dag',
+      p2: "Best Peanut Sauce on the Island", p2s: "Hun eigen slogan", p3: "Drie soepen", p3s: "Kip, Arubaans rundvlees of vis",
       reviews: 'reviews', read_reviews: 'Lees de reviews',
       why_k: 'Een lokale favoriet', why_h: 'Waarom locals blijven terugkomen',
       why_lead: 'Lekker en betaalbaar lokaal eten met vriendelijke bediening, midden in de stad.',
       w1: 'De pindasaus', w1p: 'Het restaurant is ernaar vernoemd, en het zit bij veel gerechten.',
-      w2: 'Arubaanse klassiekers', w2p: 'Pan bati, gebakken funchi, keri keri en gebakken banaan, plus een soep van de dag.',
+      w2: 'Arubaanse klassiekers', w2p: "Keshi yena, carni stoba, kerri kerri en balchi pisca, met pan bati of funchi erbij.",
       w3: 'Gezinsvriendelijk', w3p: 'Een ontspannen plek voor het hele gezin, met een kindermenu.',
       gal_k: 'Uit de keuken', gal_h: 'Proef Peanuts',
       band_h: 'Je vindt ons aan de Adriaan Laclé Boulevard', band_p: 'In het Rutena-winkelcentrum, in het centrum van Oranjestad.', band_btn: 'Plan je bezoek',
-      menu_h: 'Lokaal eten, vers gekookt',
-      feat_h: 'Vergeet de pindasaus niet', feat_p: 'De pindasaus is waar Peanuts om bekendstaat. Vraag erom bij je maaltijd.',
-      menu_note: 'Voorbeeldmenu, nog te bevestigen met Peanuts. Alles met [price] is een voorbeeld.',
+      menu_h: "Lokale en internationale keuken",
+      feat_h: 'Vergeet de pindasaus niet', feat_p: "Hun slogan zegt het al: \"Best Peanut Sauce on the Island\". Probeer de friet met pindasaus, of vraag erom bij je maaltijd.",
+      menu_note: "Van het afhaalmenu van Peanuts. Prijzen in Arubaanse florin (AWG) en ze kunnen veranderd zijn, dus check het even bij het restaurant.",
       rev_h: 'Wat gasten zeggen', rev_lead: 'Beoordeling op Google, stand', rev_lead2: 'Tik op de kaart om de echte reviews te lezen.',
       rev_lead_no: 'Lees wat echte gasten zeggen.', rev_card: "Beoordelingen, foto's en reviews van echte gasten.",
       read_g: 'Lees op Google',
@@ -691,9 +685,8 @@ html.lock .quick{display:none}
       visit_h: 'Kom langs voor een bord', visit_lead: 'Aan de Adriaan Laclé Boulevard in het Rutena-winkelcentrum, in het centrum van Oranjestad.',
       landmark: 'In het Rutena-winkelcentrum',
       l_addr: 'Adres', l_hours: 'Openingstijden', l_pay: 'Betalen', l_phone: 'Telefoon', tbc: 'Openingstijden nog te bevestigen', pay_tbc: 'Betaalmogelijkheden nog te bevestigen',
-      ph: 'Foto volgt', sample: 'Voorbeeldfoto', photo_by: 'Foto:', credits: ''
-    },
-    es: {}
+      ph: 'Foto volgt'
+    }
   };
   // =====================================================================
 
@@ -706,8 +699,6 @@ html.lock .quick{display:none}
   // --- Links from CONFIG ---
   const hrefs = { directions: CONFIG.directions, google: CONFIG.google, tripadvisor: CONFIG.tripadvisor, facebook: CONFIG.facebook, instagram: CONFIG.instagram, reserve: CONFIG.reserve, tel: 'tel:' + CONFIG.tel };
   $$('[data-link]').forEach(a => { const h = hrefs[a.dataset.link]; if (!h) { a.hidden = true; return; } a.href = h; if (!h.startsWith('tel:')) { a.target = '_blank'; a.rel = 'noopener'; } });
-  // Real logo: shows assets/logo file when it exists, otherwise the simple mark stays
-  if (CONFIG.logo) { const probe = new Image(); probe.onload = () => { $$('[data-logo]').forEach(i => { i.src = CONFIG.logo; i.hidden = false; }); document.documentElement.classList.add('has-logo'); }; probe.src = CONFIG.logo; }
   $$('[data-address]').forEach(el => el.textContent = CONFIG.address);
   $$('[data-phone]').forEach(el => el.textContent = CONFIG.phone);
   $$('[data-stars]').forEach(el => {
@@ -717,12 +708,12 @@ html.lock .quick{display:none}
   });
 
   // --- Media helper: <div class="media"> with small/large image (+ optional video) and a placeholder ---
-  function fillMedia(m, { name, url, video, alt, sample, eager }) {
-    const sm = url || `assets/photos/${name}-sm.jpg`, lg = url || `assets/photos/${name}.jpg`;
+  function fillMedia(m, { name, video, alt, eager }) {
+    const sm = `assets/photos/${name}-sm.jpg`, lg = `assets/photos/${name}.jpg`;
     m.dataset.src = video || sm;
     const img = document.createElement('img');
     img.alt = alt || ''; img.decoding = 'async'; if (!eager) img.loading = 'lazy';
-    if (!url) { img.srcset = `${sm} 800w, ${lg} 1600w`; img.sizes = '(min-width: 820px) 50vw, 100vw'; }
+    img.srcset = `${sm} 800w, ${lg} 1920w`; img.sizes = eager ? '(min-width: 820px) 50vw, 100vw' : '(min-width: 820px) 34vw, 50vw';
     img.src = sm;
     m.appendChild(img);
     if (video) {
@@ -731,17 +722,16 @@ html.lock .quick{display:none}
       v.setAttribute('aria-hidden', 'true'); m.appendChild(v);
       v.addEventListener('error', () => v.remove());
     }
-    if (sample) { const tg = document.createElement('span'); tg.className = 'tag'; tg.dataset.t = 'sample'; m.appendChild(tg); }
     const ph = document.createElement('div'); ph.className = 'ph';
-    ph.innerHTML = '<svg aria-hidden="true"><use href="#i-logo"/></svg><span data-t="ph"></span>' + (CONFIG.showFilePaths ? '<code></code>' : '');
-    if (CONFIG.showFilePaths) ph.querySelector('code').textContent = url ? url : `${lg} + ${name}-sm.jpg`;
+    ph.innerHTML = '<span data-t="ph">Photo coming soon</span>' + (CONFIG.showFilePaths ? '<code></code>' : '');
+    if (CONFIG.showFilePaths) ph.querySelector('code').textContent = `${lg} + ${name}-sm.jpg`;
     m.appendChild(ph);
     img.addEventListener('error', () => m.classList.add('is-missing'));
     img.addEventListener('load', () => m.classList.remove('is-missing'));
   }
 
   // --- Hero ---
-  fillMedia($('#heroMedia'), { name: HERO.photo, url: HERO.url, video: HERO.video, alt: HERO.alt, sample: HERO.sample, eager: true });
+  fillMedia($('#heroMedia'), { name: HERO.photo, video: HERO.video, alt: HERO.alt, eager: true });
   if (HERO.position) $$('#heroMedia img, #heroMedia video').forEach(el => el.style.objectPosition = HERO.position);
 
   // --- Gallery ---
@@ -749,24 +739,10 @@ html.lock .quick{display:none}
   PHOTOS.forEach((p, i) => {
     const b = document.createElement('button'); b.type = 'button'; b.dataset.i = i;
     const m = document.createElement('div'); m.className = 'media';
-    fillMedia(m, { name: p.name, url: p.url, alt: p.alt, sample: p.sample });
+    fillMedia(m, { name: p.name, alt: p.alt });
     const cap = document.createElement('span'); cap.className = 'cap'; cap.dataset.cap = i; m.appendChild(cap);
     b.appendChild(m); gal.appendChild(b);
   });
-
-  // --- Photo credits (required by the free licenses of the placeholder photos) ---
-  function renderCredits() {
-    const box = $('#photoCredits'); box.innerHTML = '';
-    const list = [HERO, ...PHOTOS].filter(p => p.url && p.credit);
-    if (!list.length) return;
-    box.append(t('credits') + ' ');
-    list.forEach((p, i) => {
-      const a = document.createElement('a'); a.href = p.credit.link; a.target = '_blank'; a.rel = 'noopener';
-      a.textContent = `${p.credit.by} (${p.credit.license})`;
-      box.append(a); if (i < list.length - 1) box.append(', ');
-    });
-    box.append('.');
-  }
 
   // --- Menu ---
   function renderMenu() {
@@ -825,7 +801,7 @@ html.lock .quick{display:none}
     $('#revLead').hidden = noRatings; $('#revLeadNo').hidden = !noRatings;
     $$('[data-cap]').forEach(el => el.textContent = L(PHOTOS[el.dataset.cap].caption));
     $$('#lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-    renderMenu(); renderHours(); renderCredits();
+    renderMenu(); renderHours();
   }
   function setLang(code) { lang = code; try { localStorage.setItem('pn-lang', code); } catch (e) {} applyLang(); }
   applyLang();
@@ -849,9 +825,9 @@ html.lock .quick{display:none}
   function show(i) {
     const list = shown(); if (!list.length) return;
     cur = (i + list.length) % list.length; const p = PHOTOS[list[cur].dataset.i];
-    lbimg.src = p.url || `assets/photos/${p.name}.jpg`; lbimg.alt = p.alt;
+    lbimg.src = `assets/photos/${p.name}.jpg`; lbimg.alt = p.alt;
     $('#lbcount').textContent = `${cur + 1} / ${list.length}`;
-    $('#lbcap').textContent = L(p.caption) + (p.credit ? ` · ${t('photo_by')} ${p.credit.by} (${p.credit.license})` : '');
+    $('#lbcap').textContent = L(p.caption);
   }
   function close() { lb.hidden = true; document.documentElement.classList.remove('lock'); lbimg.removeAttribute('src'); if (lastFocus) lastFocus.focus(); }
   gal.addEventListener('click', e => {
